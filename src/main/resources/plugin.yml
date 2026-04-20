@@ -1,0 +1,19 @@
+name: MarketFlux
+version: 1.0.0
+main: com.bey.marketflux.MarketFlux
+api-version: 1.21
+authors: [SeuNome]
+description: Motor de Economia Dinamica
+softdepend: [Vault, ShopGUIPlus, PlaceholderAPI, Floodgate]
+permissions:
+  marketflux.admin:
+    description: Permissao para administrar o plugin
+    default: op
+
+commands:
+  marketflux:
+    description: Comandos de admin
+    aliases: [mf]
+    permission: marketflux.admin
+  mfdebug:
+    description: Debug

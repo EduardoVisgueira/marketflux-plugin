@@ -1,0 +1,12 @@
+# events/example_rain.yml
+display-name: "&b🌧 Chuva Intensa"
+visuals:
+  bossbar: "&b🌧 Chuva: Agricultura desvalorizada!"
+
+trigger:
+  chance: 10.0
+
+modifiers:
+  - group: "farm_basica" # Esse nome tem que existir no groups.yml
+    action: MULTIPLY
+    value: 0.5 # Preço cai pela metade

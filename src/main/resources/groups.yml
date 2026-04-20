@@ -1,0 +1,7 @@
+groups:
+  farm_basica:
+    display_name: "Agricultura Básica"
+    items:
+      - WHEAT
+      - POTATO
+      - CARROT

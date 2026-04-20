@@ -1,0 +1,7 @@
+# Configuração Principal do MarketFlux
+settings:
+  language: "pt-BR"
+  debug-mode: true
+
+database:
+  type: "SQLITE" # ou MYSQL
